@@ -79,6 +79,22 @@ const projects = [
       { label: "View Project ➡️", url: "https://github.com/niyoblaise/Pokedex" },
     ],
   },
+    {
+        title: "SPTTS (Smart Public Transport Tracking System)",
+        description:
+            "SPTTS is a smart public transport tracking system that helps users monitor buses, routes, and locations in real time through an easy-to-use platform.",
+        tech: ["React", "Spring Boot", "GPS", "Tailwind CSS", "PostGIS"],
+        links: [
+            {
+                label: "View Frontend ➡️",
+                url: "https://github.com/niyoblaise/SPTTS-Frontend",
+            },
+            {
+                label: "View Backend ➡️",
+                url: "https://github.com/niyoblaise/SPTTS-Backend",
+            },
+        ],
+    },
   {
     title: "SPTTS (Smart Public Transport Tracking System)",
     description:
