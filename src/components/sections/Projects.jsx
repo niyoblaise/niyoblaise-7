@@ -80,7 +80,7 @@ const projects = [
     ],
   },
     {
-        title: "SPTTS (Smart Public Transport Tracking System)",
+        title: "Twende Platform",
         description:
             "SPTTS is a smart public transport tracking system that helps users monitor buses, routes, and locations in real time through an easy-to-use platform.",
         tech: ["React", "Spring Boot", "GPS", "Tailwind CSS", "PostGIS"],
