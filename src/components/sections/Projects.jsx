@@ -84,7 +84,7 @@ const projects = [
         description:
             "Twende platform is a vehicle rental management system for companies that rent out cars and trucks. It runs\n" +
             "the full rental operation in one place and shows owners which vehicles actually make money.",
-        tech: ["React", "FastAPI", "React Native", "Tailwind CSS"],
+        tech: ["React", "FastAPI", "React Native", "Tailwind CSS","Postgres DB"],
         links: [
             {
                 label: "View Frontend ➡️",
