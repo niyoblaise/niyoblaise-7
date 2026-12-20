@@ -4,7 +4,7 @@ import { RevealOnScroll } from "../RevealOnScroll";
 
 const projects = [
   {
-    title: "Self-Hosted Home Server & Cloud Infrastructure",
+    title: "Self-Hosted Home  Server & Cloud Infrastructure",
     description:
         "Architected and deployed a containerized media streaming and file-sharing server (Jellyfin, FileBrowser, Caddy) on Ubuntu Server using Docker Compose and Tailscale Funnel for zero-trust public HTTPS access without router port forwarding",
     tech: ["UbuntuServer", "Docker", "Docker Compose", "Tailscale","Tailscale Funnel", "Jellyfin", "FileBrowser", "Caddy", "Netplan", "systemd"],
