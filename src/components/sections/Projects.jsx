@@ -1,6 +1,7 @@
 import { RevealOnScroll } from "../RevealOnScroll";
 
 
+
 const projects = [
   {
     title: "Self-Hosted Home Server & Cloud Infrastructure",
