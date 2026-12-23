@@ -34,6 +34,19 @@ const projects = [
       },
     ],
   },
+    {
+        title: "ChatBot – AI-powered Conversation",
+        description:
+            "ChatBot is a simple AI assistant powered by OpenAI, built to deliver smart, real-time responses in a clean chat interface.",
+        tech: ["React", "FastAPI", "OpenAI API", "Tailwind CSS"],
+        links: [
+            {
+                label: "View Project ➡️",
+                url: "https://front-end-vert-nine-45.vercel.app/",
+            },
+        ],
+    },
+
   {
     title: "Blog App",
     description:
