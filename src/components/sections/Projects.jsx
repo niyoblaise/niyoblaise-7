@@ -35,7 +35,7 @@ const projects = [
     ],
   },
     {
-        title: "ChatBot – AI-powered Conversation",
+        title: "1000 folds Rwanda",
         description:
             "ChatBot is a simple AI assistant powered by OpenAI, built to deliver smart, real-time responses in a clean chat interface.",
         tech: ["React", "FastAPI", "OpenAI API", "Tailwind CSS"],
