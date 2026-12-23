@@ -38,11 +38,11 @@ const projects = [
         title: "1000 folds Rwanda",
         description:
             "Built an on-demand laundry pickup and delivery platform allowing customers to schedule pickups, track order status in real time, and manage deliveries. ",
-        tech: ["React", "FastAPI", "OpenAI API", "Tailwind CSS"],
+        tech: ["React", "Express Js", "Node js", "Tailwind CSS"],
         links: [
             {
                 label: "View Project ➡️",
-                url: "https://front-end-vert-nine-45.vercel.app/",
+                url: "https://1000folds.rw/",
             },
         ],
     },
