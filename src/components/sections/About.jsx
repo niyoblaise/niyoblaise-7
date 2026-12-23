@@ -197,7 +197,7 @@ export const About = () => {
                   <strong className="text-white">
                     Bachelor&apos;s in Software Engineering
                   </strong>{" "}
-                  - Adventist University of Central Africa (2022-Present)
+                  - Adventist University of Central Africa (2022-2026)
                 </li>
 
                 <li>
