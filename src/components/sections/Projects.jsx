@@ -37,7 +37,7 @@ const projects = [
     {
         title: "1000 folds Rwanda",
         description:
-            "ChatBot is a simple AI assistant powered by OpenAI, built to deliver smart, real-time responses in a clean chat interface.",
+            "Built an on-demand laundry pickup and delivery platform allowing customers to schedule pickups, track order status in real time, and manage deliveries. ",
         tech: ["React", "FastAPI", "OpenAI API", "Tailwind CSS"],
         links: [
             {
