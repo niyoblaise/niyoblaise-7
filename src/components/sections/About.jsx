@@ -42,7 +42,7 @@ export const About = () => {
     "JWT",
     "RBAC",
     "2FA / TOTP",
-      ""
+      "Prisma"
   ];
 
   const databaseSkills = [
