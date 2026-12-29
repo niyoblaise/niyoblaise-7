@@ -54,6 +54,7 @@ export const About = () => {
     "Oracle",
     "MongoDB",
     "Redis",
+      "Mongo Atlas"
   ];
 
   const devopsSkills = [
