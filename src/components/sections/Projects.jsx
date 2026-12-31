@@ -21,7 +21,15 @@ const projects = [
       { label: "View Live Project ➡️", url: "https://taskomi.africa/login" },
     ],
   },
-
+  {
+    title: "StakeMaster",
+    description:
+        "StakeMaster is a football prediction platform that combines historical match data, machine learning models, and statistical analysis to generate match predictions, evaluate betting opportunities, and track prediction performance. It features automated data collection, model training, historical data archiving, and real-time prediction APIs.",
+    tech: ["React", "Spring Boot", "Python", "PostgreSQL", "Docker"],
+    links: [
+      { label: "View Live Project ➡️", url: "https://stakemaster.cc.cd" },
+    ],
+  },
   {
     title: "ChatBot – AI-powered Conversation",
     description:
